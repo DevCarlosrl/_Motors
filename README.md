@@ -1,2 +1,2 @@
 # _Motors
-Construção de um projeto full stack de venda de carros
+Construção de uma landing page de venda de carros
